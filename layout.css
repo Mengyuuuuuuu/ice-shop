@@ -1,0 +1,104 @@
+body {
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+    margin: 0;
+    padding: 0 20px;
+    background-color: #fff0f5;
+    color: #333;
+  }
+  
+  header {
+    background-color: #ff69b4;
+    color: white;
+    padding: 20px;
+    text-align: center;
+  }
+  
+  .name {
+    color: #d63384;
+    text-align: center;
+  }
+ 
+  .site-header {
+    background-color: #80cbdb;
+    color: white;
+    text-align: center;
+    padding: 20px;
+  }
+  
+  .logo {
+    width: 380px;
+    height: auto;
+    display: block;
+    margin: 0 auto 10px auto;
+  }
+  
+  .title {
+    font-size: 32px;
+    margin: 10px 0 5px 0;
+  }
+  
+  .subtitle {
+    font-size: 18px;
+    margin: 0;
+    font-weight: normal;
+  }
+  
+  
+  .beschreibung,
+  .zeiten,
+  .wochenangebot,
+  .bilder,
+  .tabelle {
+    background-color: #fff;
+    margin: 20px auto;
+    padding: 20px;
+    max-width: 700px;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(255, 182, 193, 0.4);
+  }
+  
+  .wochenangebot {
+    border: 2px dashed #ff69b4;
+    background-color: #ffe4ec;
+  }
+  
+  .bilder img {
+    width: 180px;
+    height: auto;
+    object-fit: cover;
+    margin: 0 8px 12px 0;
+    border-radius: 8px;
+  }
+  
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    background-color: #fffafc;
+  }
+  
+  table, th, td {
+    border: 1px solid #ffb6c1;
+  }
+  
+  th, td {
+    padding: 12px;
+    text-align: left;
+  }
+  
+  footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #ffe4ec;
+    margin-top: 40px;
+    color: #777;
+  }
+  
+  a {
+    color: #ff69b4;
+    text-decoration: none;
+  }
+  
+  a:hover {
+    text-decoration: underline;
+  }
